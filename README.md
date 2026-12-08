@@ -1,104 +1,244 @@
-<h1 align="center">Hi, I'm Anirudh 👋</h1>
-<h3 align="center">AI & ML Engineer • Full Stack Developer • Research Enthusiast</h3>
 
-<p align="center">
-  Building AI systems, scalable web applications, and research-driven projects.
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi,%20I'm%20Anirudh%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20Agentic%20AI&descAlignY=60&descSize=15" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+AI-powered+applications;Exploring+Agentic+AI+%26+LLM+Security;Developing+Full+Stack+Applications;Turning+Ideas+Into+Working+Projects" />
+
+<br/>
+
+<a href="https://github.com/Anirudh9247">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/Anirudh9247/qrng_interactive">
+<img src="https://img.shields.io/badge/QRNG%20Project-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</a>
+<a href="https://github.com/beyondauramarketing/Signal-V2">
+<img src="https://img.shields.io/badge/DogeshSignal-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Anirudh9247&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+
+</div>
+
+<br/>
+
+## ⚡ About Me
+
+I'm a **B.Tech Computer Science and Engineering student specializing in AI & ML** at ACE Engineering College, Hyderabad (2027 batch).
+
+I enjoy building software applications, experimenting with AI technologies, and exploring how intelligent systems can solve practical problems.
+
+My interests lie at the intersection of Software Engineering, Artificial Intelligence, and Agentic Systems.
+
+- 🎓 B.Tech CSE (AI & ML) — ACE Engineering College
+- 💻 Interested in Software Development and AI Engineering
+- 🤖 Exploring LLMs, RAG, Agentic AI, and LLM Security
+- 🔐 Developing SentinelMem, a research-oriented project on memory security in LLM agents
+- ⚛️ Built a Quantum Random Number Generator using Qiskit and FastAPI
+- 📄 Research publication: QRNG — IJSREM Vol. 10
+- 🌱 Currently strengthening Java, Spring Boot, SQL, and backend development
+- 🧩 Interested in building practical applications and learning through implementation
+
+<br/>
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+### Frontend Development
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge"/>
+</p>
+
+### Databases & Tools
+
+<p>
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+### AI / ML & Emerging Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-6C3483?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Security-8E44AD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vector_Databases-1ABC9C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white"/>
 </p>
 
 <br/>
 
-## 🚀 About Me
+## 🚀 Featured Projects
 
-- 🎓 Final-year B.Tech CSE (AI & ML), ACE Engineering College, Hyderabad
-- 💻 Passionate about AI, Machine Learning, and Full Stack Development
-- 🌱 Currently exploring LLM Security, Agentic AI, and Memory Governance
-- 🧠 Solving problems consistently on LeetCode and competitive coding platforms
-- ⚡ I enjoy turning research ideas into production-ready applications
-- 📄 Published research: *IJSREM Vol. 10* — Quantum Random Number Generator
+### 🔐 SentinelMem
+**LLM Agent Memory Security Research Project**
 
-<br/>
+Exploring cross-backend memory security and defense mechanisms against memory poisoning attacks in LLM-based agents.
 
-## 🛠 Tech Stack
+- Investigating memory provenance and trust mechanisms.
+- Exploring state-aware defenses across memory and retrieval workflows.
+- Studying attack simulation and memory integrity.
 
-**Languages**
+`Python` `LLM Security` `RAG` `FAISS` `Agentic AI`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<sub>Currently under development.</sub>
 
-**Frontend**
+---
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
+### ⚛️ Quantum Random Number Generator
+**Interactive Quantum Randomness & Statistical Analysis Platform**
 
-**Backend**
+A full-stack application that generates quantum random numbers using Qiskit Aer and provides an interactive interface for randomness generation and statistical analysis.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+- Quantum randomness generation using Qiskit Aer.
+- FastAPI-based backend.
+- Interactive Next.js frontend.
+- Statistical analysis and visualization.
 
-**Database**
+`Python` `Qiskit Aer` `FastAPI` `Next.js` `React` `PostgreSQL`
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+📄 **Research Publication:** IJSREM Vol. 10
 
-**AI / ML**
+[GitHub Repository](https://github.com/Anirudh9247/qrng_interactive) |
+[Research DOI](https://doi.org/10.55041/IJSREM59926)
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+---
 
-<br/>
+### 🛡️ DogeshSignal
+**AI-Powered Communication Analysis Platform**
 
-## ⭐ Featured Projects
+An AI-powered communication coach that analyzes messages to identify manipulation tactics and communication patterns.
 
-### 🧠 [SentinelMem](#)
-Cross-backend memory trust governance framework for persistent memory security in LLM agents — spanning agentic AI systems security, NLP, and trustworthy AI.
+- AI-assisted message analysis.
+- Subscription and payment integration.
+- Server-authoritative pricing.
+- HMAC webhook verification.
+- Tier-based subscription architecture.
 
-### 🛡️ [DogeshSignal](https://github.com/beyondauramarketing/Signal-V2)
-AI-powered communication coach SaaS that analyzes messages for manipulation tactics. Built with Node.js/Express, React/Vite, Supabase, Razorpay, and the Gemini API — featuring server-authoritative pricing, HMAC webhook verification, and a tiered subscription model.
+`React` `Vite` `Node.js` `Express` `Supabase` `Gemini API`
+
+[GitHub Repository](https://github.com/beyondauramarketing/Signal-V2)
+
+---
 
 ### 👨‍🏫 MentorMesh
-City-first mentor matching platform built in a 7-day hackathon using FastAPI, PostgreSQL, React, Tailwind CSS, JWT auth, and the Claude API.
+**Mentor Discovery & Matching Platform**
 
-### ⚛️ [Quantum Random Number Generator](https://qrng-interactive.vercel.app)
-Full-stack quantum randomness generator and statistical analysis tool using FastAPI, Qiskit-Aer, Next.js, and SQLAlchemy. Published in **IJSREM Vol. 10** (DOI: [10.55041/IJSREM59926](https://doi.org/10.55041/IJSREM59926)).
+A city-first mentor matching platform developed during a 7-day hackathon.
+
+- Mentor discovery and matching.
+- REST API backend.
+- JWT-based authentication.
+- PostgreSQL database integration.
+- AI-powered functionality using Claude API.
+
+`Python` `FastAPI` `React` `Tailwind CSS` `PostgreSQL` `JWT`
 
 <br/>
 
-## 📊 GitHub Stats
+## 📚 Currently Learning
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anirudh9247&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Anirudh9247&theme=tokyonight&hide_border=true" />
-</p>
+- ☕ Java and Spring Boot
+- 🗄️ Database design and advanced SQL
+- 🤖 Agentic AI and LLM application development
+- 🔎 Retrieval-Augmented Generation (RAG)
+- 🔐 Security and reliability in AI systems
+- ⚙️ Backend architecture and scalable applications
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anirudh9247&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<br/>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Anirudh9247&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anirudh9247&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anirudh9247&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Anirudh9247&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
 
 <br/>
 
 ## 🏆 Coding Profiles
 
-<p align="left">
-  <a href="#"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-</p>
+<div align="center">
+
+<a href="https://leetcode.com/u/Anirudh_3103/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://codeforces.com/profile/anirudh9247">
+<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
+
+<a href="https://www.codechef.com/users/anirudh_3103">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<a href="https://www.hackerrank.com/23ag1a66d0">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+</div>
 
 <br/>
 
-<p align="center">
-  <i>"Learning. Building. Improving. Every single day."</i>
-</p>
+## 🤝 Let's Connect
+
+I'm interested in opportunities involving Software Engineering, Backend Development, AI Engineering, and Agentic AI.
+
+Always open to collaborating on interesting projects, exploring new technologies, and learning from the developer community.
+
+<div align="center">
+
+<a href="https://github.com/Anirudh9247">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<i>"Learn continuously. Build consistently. Improve relentlessly."</i>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
+
+</div>
