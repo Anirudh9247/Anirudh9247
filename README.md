@@ -1,17 +1,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi,%20I'm%20Anirudh%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20Agentic%20AI&descAlignY=60&descSize=15" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+AI-powered+applications;Exploring+Agentic+AI+%26+LLM+Security;Developing+Full+Stack+Applications;Turning+Ideas+Into+Working+Projects" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%2C%20I%27m%20Anirudh%20%F0%9F%91%8B&fontSize=36&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20AI%20%26%20ML%20%C2%B7%20Agentic%20AI&descAlignY=56&descSize=16&animation=fadeIn" width="100%" alt="Anirudh profile banner"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1000&color=8E75B2&center=true&vCenter=true&width=820&lines=Building+AI-Powered+Applications;Exploring+Agentic+AI+%26+LLM+Security;Developing+Full+Stack+Applications;Learning+%7C+Building+%7C+Improving" alt="Typing SVG"/>
+
+<br/><br/>
 
 <a href="https://github.com/Anirudh9247">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://github.com/Anirudh9247/qrng_interactive">
-<img src="https://img.shields.io/badge/QRNG%20Project-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/QRNG%20Project-6E56CF?style=for-the-badge&logo=python&logoColor=white"/>
 </a>
 <a href="https://github.com/beyondauramarketing/Signal-V2">
 <img src="https://img.shields.io/badge/DogeshSignal-000000?style=for-the-badge&logo=github&logoColor=white"/>
@@ -19,11 +21,12 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Anirudh9247&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Anirudh9247&label=PROFILE%20VIEWS&color=6E56CF&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
 <br/>
+
 
 ## ⚡ About Me
 
